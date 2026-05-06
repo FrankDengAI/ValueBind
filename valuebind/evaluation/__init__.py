@@ -1,0 +1,101 @@
+"""
+Evaluation utilities for ValueBind.
+"""
+
+from .evaluator import (
+    ValueBindEvaluator,
+    EvaluationConfig,
+    MetricResult,
+    RegressionMetrics,
+    ClassificationMetrics,
+    FactorAnalysis,
+    CalibrationAnalysis,
+    CrossModalConsistency,
+    ErrorAnalysis,
+    BootstrapConfidenceIntervals,
+    evaluate_model,
+    compare_models
+)
+from .visualizer import (
+    TrainingVisualizer,
+    FactorVisualizer,
+    PredictionVisualizer,
+    CalibrationVisualizer,
+    EmbeddingVisualizer,
+    AttentionVisualizer,
+    ComprehensiveVisualizer,
+    create_visualization_dashboard
+)
+from .benchmark import (
+    BenchmarkConfig,
+    BenchmarkRunner,
+    BenchmarkResult,
+    SystemInfoCollector,
+    MemoryProfiler,
+    LatencyProfiler,
+    ThroughputBenchmark,
+    ModelComparator,
+    AblationStudy,
+    StressTest,
+    run_standard_benchmark,
+    compare_models_benchmark
+)
+from .explainability import (
+    ExplanationResult,
+    GradientAnalyzer,
+    AttentionAnalyzer,
+    FeatureImportance,
+    SHAPExplainer,
+    ModalityAttributor,
+    CounterfactualExplainer,
+    ConceptExtractor,
+    DecisionPathAnalyzer,
+    InterpretabilityReport,
+    explain_prediction
+)
+
+__all__ = [
+    "ValueBindEvaluator",
+    "EvaluationConfig",
+    "MetricResult",
+    "RegressionMetrics",
+    "ClassificationMetrics",
+    "FactorAnalysis",
+    "CalibrationAnalysis",
+    "CrossModalConsistency",
+    "ErrorAnalysis",
+    "BootstrapConfidenceIntervals",
+    "evaluate_model",
+    "compare_models",
+    "TrainingVisualizer",
+    "FactorVisualizer",
+    "PredictionVisualizer",
+    "CalibrationVisualizer",
+    "EmbeddingVisualizer",
+    "AttentionVisualizer",
+    "ComprehensiveVisualizer",
+    "create_visualization_dashboard",
+    "BenchmarkConfig",
+    "BenchmarkRunner",
+    "BenchmarkResult",
+    "SystemInfoCollector",
+    "MemoryProfiler",
+    "LatencyProfiler",
+    "ThroughputBenchmark",
+    "ModelComparator",
+    "AblationStudy",
+    "StressTest",
+    "run_standard_benchmark",
+    "compare_models_benchmark",
+    "ExplanationResult",
+    "GradientAnalyzer",
+    "AttentionAnalyzer",
+    "FeatureImportance",
+    "SHAPExplainer",
+    "ModalityAttributor",
+    "CounterfactualExplainer",
+    "ConceptExtractor",
+    "DecisionPathAnalyzer",
+    "InterpretabilityReport",
+    "explain_prediction"
+]
